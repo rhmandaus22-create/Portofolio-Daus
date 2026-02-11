@@ -1,0 +1,66 @@
+:root {
+    --accent: #a855f7;
+    --accent-2: #6366f1;
+    --accent-3: #22d3ee;
+    --bg-dark: #0f1117;
+    --card-bg: rgba(17, 24, 39, 0.6);
+    --text-main: #e5e7eb;
+    --text-dim: #9ca3af;
+    --glass-border: rgba(99, 102, 241, 0.25);
+    --glow: 0 0 40px rgba(99, 102, 241, 0.25);
+    --avatar-size: 220px;
+    --avatar-fit: cover;
+    --avatar-position: 50% 20%;
+    --skill-icon-size: 64px;
+    --skill-icon-inner: 32px;
+}
+
+.light-theme {
+    --bg-dark: #f3f4f6;
+    --card-bg: rgba(255, 255, 255, 0.85);
+    --text-main: #111827;
+    --text-dim: #6b7280;
+    --glass-border: rgba(99, 102, 241, 0.15);
+    --glow: 0 10px 40px rgba(99, 102, 241, 0.25);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    height: 100%;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background: var(--bg-dark);
+    color: var(--text-main);
+    line-height: 1.6;
+    overflow-x: hidden;
+    transition: all 0.5s ease;
+    min-height: 100vh;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-dark);
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(var(--accent), var(--accent-3));
+    border-radius: 5px;
+}
+
+/* Selection */
+::selection {
+    background: var(--accent);
+    color: #000;
+}

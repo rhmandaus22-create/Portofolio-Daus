@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daus | Historian & Digital Humanist</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/sections.css">
+</head>
+<body class="dark-theme">
+    <div class="bg-animation"></div>
+    <div class="batik-pattern"></div>
+    
+    <div class="dashboard">
+        <!-- Theme Toggle -->
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme">
+            <i data-lucide="moon" class="moon-icon"></i>
+            <i data-lucide="sun" class="sun-icon"></i>
+        </button>
+
+        <!-- Top Navigation -->
+        <nav class="top-nav glass">
+            <a href="#tentang-saya" class="nav-link">About</a>
+            <a href="#pengalaman" class="nav-link">Resume</a>
+            <a href="#portofolio" class="nav-link">Portfolio</a>
+            <a href="#kontak" class="nav-link">Contact</a>
+        </nav>
+
+        <!-- Resume Layout -->
+        <div class="resume-layout">
+            <aside class="sidebar-card glass">
+                <div class="sidebar-header">
+                    <div class="image-frame">
+                        <div class="avatar-bg"></div>
+                        <img src="img/profil.jpg" alt="Foto Rahman Daus" class="avatar-photo">
+                        <div class="avatar-large">D</div>
+                        <div class="status-indicator" title="Available for work"></div>
+                    </div>
+                    <div class="sidebar-name-role">
+                        <h3 class="sidebar-name">Rahman Daus</h3>
+                        <span class="sidebar-role">Desain Graphis • Historian</span>
+                    </div>
+                </div>
+                <div class="sidebar-info">
+                    <div class="info-item">
+                        <i data-lucide="mail"></i>
+                        <span>rhmandaus22@gmail.com</span>
+                    </div>
+                    <div class="info-item">
+                        <i data-lucide="phone"></i>
+                        <span>+62 822 8705 7914</span>
+                    </div>
+                    <div class="info-item">
+                        <i data-lucide="calendar"></i>
+                        <span>January, 22, 2004</span>
+                    </div>
+                    <div class="info-item">
+                        <i data-lucide="map-pin"></i>
+                        <span>Kendari, Indonesia</span>
+                    </div>
+                </div>
+                <div class="sidebar-social">
+                    <a href="#" class="social-link" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                    <a href="#" class="social-link" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                    <a href="#" class="social-link" aria-label="GitHub"><i data-lucide="github"></i></a>
+                    <a href="#" class="social-link" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                </div>
+            </aside>
+            <main class="resume-main">
+
+        <!-- About Section -->
+        <section class="about-section glass" id="tentang-saya">
+            <div class="section-tag">01. Profil</div>
+            <div class="about-content about-content-single">
+                <div class="about-info">
+                    <h2 class="section-title">Resume</h2>
+                    <p class="about-text">
+                        Saya adalah lulusan <span class="highlight">S1 Ilmu Sejarah</span> dari 
+                        <span class="highlight">Universitas Halu Oleo</span> yang berpengalaman dalam 
+                        penelitian dan analisis sosial-budaya Indonesia. Saya menguasai 
+                        <span class="highlight">Microsoft Office</span>, termasuk rumus Excel untuk 
+                        analisis data, serta perangkat lunak penelitian seperti 
+                        <span class="highlight">Zotero</span>, dan tengah mengembangkan kemampuan sebagai 
+                        <span class="highlight">web programmer pemula</span>. Dengan kombinasi keahlian ini, saya berkomitmen untuk berkontribusi dalam 
+                        dunia akademik, pelestarian budaya, dan industri kreatif berbasis sejarah.
+                    </p>
+                    
+                    <!-- Education Card -->
+                    <div class="education-card">
+                        <div class="edu-icon">
+                            <i data-lucide="graduation-cap"></i>
+                        </div>
+                        <div class="edu-details">
+                            <h3>Pendidikan</h3>
+                            <p class="major">S1 Ilmu Sejarah</p>
+                            <p class="school">Universitas Halu Oleo</p>
+                            <div class="gpa-badge">
+                                <span class="gpa-label">IPK</span>
+                                <span class="gpa-value" data-target="3.95">3.95</span>
+                                <span class="gpa-scale">/ 4.00</span>
+                                <div class="gpa-star">
+                                    <i data-lucide="star" class="star-icon"></i>
+                                    <span>Cumlaude</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <div class="stats-container">
+            <div class="stat-card glass">
+                <div class="icon-accent">
+                    <i data-lucide="trophy"></i>
+                </div>
+                <div class="stat-info">
+                    <h3 class="counter" data-target="4">0</h3>
+                    <p>Prestasi Nasional</p>
+                </div>
+            </div>
+            <div class="stat-card glass">
+                <div class="icon-accent">
+                    <i data-lucide="users"></i>
+                </div>
+                <div class="stat-info">
+                    <h3 class="counter" data-target="2">0</h3>
+                    <p>Jabatan Organisasi</p>
+                </div>
+            </div>
+            <div class="stat-card glass">
+                <div class="icon-accent">
+                    <i data-lucide="book-open"></i>
+                </div>
+                <div class="stat-info">
+                    <h3 class="counter" data-target="3">0</h3>
+                    <p>Tahun Pengalaman</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Experience Section: Organization & Achievement -->
+        <section class="experience-section" id="pengalaman">
+            <div class="section-tag">02. Pengalaman</div>
+            
+            <div class="experience-grid">
+                <!-- Organization Column -->
+                <div class="exp-column">
+                    <div class="exp-header">
+                        <div class="exp-icon">
+                            <i data-lucide="users-round"></i>
+                        </div>
+                        <h3 class="exp-title">Organisasi</h3>
+                    </div>
+                    
+                    <div class="timeline">
+                        <div class="timeline-item glass">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">2022 - 2023</span>
+                                <h4>Sekretaris Umum</h4>
+                                <p>Himpunan Mahasiswa Jurusan Ilmu Sejarah (HMJ Ilmu Sejarah)</p>
+                                <span class="timeline-org">Universitas Halu Oleo</span>
+                            </div>
+                        </div>
+                        
+                        <div class="timeline-item glass">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">2022 - 2023</span>
+                                <h4>Sekretaris Umum</h4>
+                                <p>Mahasiswa Pecinta Musholla An-Nashr FIB UHO (MPM An-Nashr FIB UHO)</p>
+                                <span class="timeline-org">Universitas Halu Oleo</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Achievement Column -->
+                <div class="exp-column">
+                    <div class="exp-header">
+                        <div class="exp-icon achievement-icon">
+                            <i data-lucide="award"></i>
+                        </div>
+                        <h3 class="exp-title">Prestasi</h3>
+                    </div>
+                    
+                    <div class="achievement-list">
+                        <div class="achievement-card glass" data-year="2024">
+                            <div class="achievement-rank rank-2">
+                                <span>2</span>
+                            </div>
+                            <div class="achievement-info">
+                                <h4>Juara 2 Lomba Karya Tulis Ilmiah</h4>
+                                <p>Tingkat Regional, Fakultas Ilmu Budaya</p>
+                                <span class="achievement-code">Nomor: 4307/UN29.13/LL/2024</span>
+                            </div>
+                            <div class="achievement-year">2024</div>
+                        </div>
+
+                        <div class="achievement-card glass" data-year="2024">
+                            <div class="achievement-rank rank-1">
+                                <span>1</span>
+                            </div>
+                            <div class="achievement-info">
+                                <h4>Juara 1 Kompetisi Debat Mahasiswa Indonesia (KDMI)</h4>
+                                <p>Fakultas Ilmu Budaya</p>
+                                <span class="achievement-code">Nomor: 4319/UN29.13/LL</span>
+                            </div>
+                            <div class="achievement-year">2024</div>
+                        </div>
+
+                        <div class="achievement-card glass" data-year="2023">
+                            <div class="achievement-rank rank-1">
+                                <span>1</span>
+                            </div>
+                            <div class="achievement-info">
+                                <h4>Juara 1 Lomba Karya Tulis Ilmiah</h4>
+                                <p>Tingkat Nasional, Fakultas Ilmu Budaya</p>
+                                <span class="achievement-code">Nomor: 5304/UN29.13/LL</span>
+                            </div>
+                            <div class="achievement-year">2023</div>
+                        </div>
+
+                        <div class="achievement-card glass" data-year="2023">
+                            <div class="achievement-rank rank-3">
+                                <span>3</span>
+                            </div>
+                            <div class="achievement-info">
+                                <h4>Juara 3 Lomba Desain Poster</h4>
+                                <p>Tingkat Regional, Fakultas Ilmu Budaya</p>
+                                <span class="achievement-code">Nomor: 5299/UN29.13/LL</span>
+                            </div>
+                            <div class="achievement-year">2023</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills-section glass" id="keahlian">
+            <div class="section-tag">03. Keahlian</div>
+            <h2 class="section-title">Kompetensi Teknis</h2>
+            
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h4><i data-lucide="file-spreadsheet"></i> Microsoft Office</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag expert icon-only" aria-label="Excel"><img src="img/logos/excel.svg" alt="Excel"></span>
+                        <span class="skill-tag expert icon-only" aria-label="Word"><img src="img/logos/word.svg" alt="Word"></span>
+                        <span class="skill-tag advanced icon-only" aria-label="PowerPoint"><img src="img/logos/powerpoint.svg" alt="PowerPoint"></span>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h4><i data-lucide="book-marked"></i> Penelitian</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag expert icon-only" aria-label="Zotero"><img src="img/logos/zotero.svg" alt="Zotero"></span>
+                        <span class="skill-tag advanced icon-only" aria-label="Metodologi Sejarah"><img src="img/logos/html5.svg" alt="Metodologi"></span>
+                        <span class="skill-tag advanced icon-only" aria-label="Analisis Data"><img src="img/logos/excel.svg" alt="Analisis Data"></span>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h4><i data-lucide="code"></i> Digital</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag beginner icon-only" aria-label="HTML"><img src="img/logos/html5.svg" alt="HTML5"></span>
+                        <span class="skill-tag beginner icon-only" aria-label="CSS"><img src="img/logos/css3.svg" alt="CSS3"></span>
+                        <span class="skill-tag intermediate icon-only" aria-label="JavaScript"><img src="img/logos/javascript.svg" alt="JavaScript"></span>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h4><i data-lucide="pen-tool"></i> Kreatif</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag advanced icon-only" aria-label="Desain Poster"><img src="img/logos/powerpoint.svg" alt="Poster"></span>
+                        <span class="skill-tag advanced icon-only" aria-label="Karya Tulis Ilmiah"><img src="img/logos/word.svg" alt="Karya Tulis"></span>
+                        <span class="skill-tag expert icon-only" aria-label="Debat"><img src="img/logos/javascript.svg" alt="Debat"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects-section" id="portofolio">
+            <div class="section-header">
+                <div class="section-tag">04. Portofolio</div>
+                <h2 class="section-title">Karya & Proyek</h2>
+                <div class="filter-bar">
+                    <button class="filter-btn active" data-filter="all">Semua</button>
+                    <button class="filter-btn" data-filter="penelitian">Penelitian</button>
+                    <button class="filter-btn" data-filter="desain">Desain</button>
+                    <button class="filter-btn" data-filter="web">Web</button>
+                </div>
+            </div>
+
+            <div class="project-grid" id="projectGrid">
+                <div class="project-card glass" data-category="penelitian">
+                    <div class="card-image research-bg">
+                        <i data-lucide="scroll"></i>
+                        <div class="card-overlay"><span>Baca Abstrak</span></div>
+                    </div>
+                    <div class="card-body">
+                        <span class="category-tag">Penelitian</span>
+                        <h3>Karya Tulis Ilmiah - Juara 1 Nasional</h3>
+                        <p>Penelitian tentang sejarah sosial-budaya dengan metodologi historis kontemporer.</p>
+                    </div>
+                </div>
+
+                <div class="project-card glass" data-category="desain">
+                    <div class="card-image design-bg">
+                        <i data-lucide="image"></i>
+                        <div class="card-overlay"><span>Lihat Desain</span></div>
+                    </div>
+                    <div class="card-body">
+                        <span class="category-tag">Desain</span>
+                        <h3>Desain Poster - Juara 3 Regional</h3>
+                        <p>Kompetisi desain poster dengan tema pelestarian budaya lokal.</p>
+                    </div>
+                </div>
+
+                <div class="project-card glass" data-category="web">
+                    <div class="card-image web-bg">
+                        <i data-lucide="globe"></i>
+                        <div class="card-overlay"><span>Live Preview</span></div>
+                    </div>
+                    <div class="card-body">
+                        <span class="category-tag">Web</span>
+                        <h3>Website Portofolio Digital</h3>
+                        <p>Website pribadi untuk menampilkan karya dan pengalaman akademik.</p>
+                    </div>
+                </div>
+
+                <div class="project-card glass" data-category="penelitian">
+                    <div class="card-image debate-bg">
+                        <i data-lucide="message-square"></i>
+                        <div class="card-overlay"><span>Dokumentasi</span></div>
+                    </div>
+                    <div class="card-body">
+                        <span class="category-tag">Debat</span>
+                        <h3>KDMI 2024 - Juara 1</h3>
+                        <p>Kompetisi Debat Mahasiswa Indonesia dengan argumen berbasis sejarah.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section glass" id="kontak">
+            <div class="section-tag">05. Kontak</div>
+            <div class="contact-content">
+                <h2 class="section-title">Mari Berkolaborasi</h2>
+                <p class="contact-desc">
+                    Tertarik dengan keahlian saya dalam penelitian sejarah, analisis budaya, 
+                    atau pengembangan digital? Mari diskusikan proyek Anda.
+                </p>
+                
+                <div class="contact-buttons">
+                    <a href="mailto:email@example.com" class="contact-btn primary">
+                        <i data-lucide="mail"></i>
+                        Email Saya
+                    </a>
+                    <a href="#" class="contact-btn secondary">
+                        <i data-lucide="download"></i>
+                        Download CV
+                    </a>
+                </div>
+                
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="LinkedIn">
+                        <i data-lucide="linkedin"></i>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Instagram">
+                        <i data-lucide="instagram"></i>
+                    </a>
+                    <a href="#" class="social-link" aria-label="GitHub">
+                        <i data-lucide="github"></i>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Twitter">
+                        <i data-lucide="twitter"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <p>&copy; 2024 Rahman Daus. Dibuat dengan <i data-lucide="heart" class="heart-icon"></i> dan Sejarah.</p>
+                <p class="footer-quote">"Historia vitae magistra est" - Sejarah adalah guru kehidupan</p>
+            </div>
+        </footer>
+            </main>
+        </div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+    <script>lucide.createIcons();</script>
+</body>
+</html>
